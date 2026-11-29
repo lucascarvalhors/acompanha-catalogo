@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-28T18:00:10+00:00",
+ "gerado_em": "2026-11-29T18:34:44+00:00",
  "fontes": [
   {
    "nome": "Cadastro manual",
@@ -25,7 +25,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:05+00:00",
+    "verificado_em": "2026-11-29T18:34:39+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -62,6 +62,11 @@
       "em": "2026-11-28T18:00:05+00:00",
       "ok": true,
       "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:39+00:00",
+      "ok": true,
+      "http": 200
      }
     ]
    },
@@ -91,7 +96,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:05+00:00",
+    "verificado_em": "2026-11-29T18:34:40+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -131,6 +136,11 @@
      },
      {
       "em": "2026-11-28T18:00:05+00:00",
+      "ok": true,
+      "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:40+00:00",
       "ok": true,
       "http": 200
      }
@@ -180,7 +190,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:05+00:00",
+    "verificado_em": "2026-11-29T18:34:40+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -220,6 +230,11 @@
      },
      {
       "em": "2026-11-28T18:00:05+00:00",
+      "ok": true,
+      "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:40+00:00",
       "ok": true,
       "http": 200
      }
@@ -262,7 +277,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:07+00:00",
+    "verificado_em": "2026-11-29T18:34:40+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -302,6 +317,11 @@
      },
      {
       "em": "2026-11-28T18:00:07+00:00",
+      "ok": true,
+      "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:40+00:00",
       "ok": true,
       "http": 200
      }
@@ -344,7 +364,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:05+00:00",
+    "verificado_em": "2026-11-29T18:34:39+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -379,6 +399,11 @@
      },
      {
       "em": "2026-11-28T18:00:05+00:00",
+      "ok": true,
+      "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:39+00:00",
       "ok": true,
       "http": 200
      }
@@ -426,7 +451,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:06+00:00",
+    "verificado_em": "2026-11-29T18:34:40+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -468,6 +493,11 @@
       "em": "2026-11-28T18:00:06+00:00",
       "ok": true,
       "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:40+00:00",
+      "ok": true,
+      "http": 200
      }
     ]
    },
@@ -497,7 +527,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:07+00:00",
+    "verificado_em": "2026-11-29T18:34:41+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -534,6 +564,11 @@
       "em": "2026-11-28T18:00:07+00:00",
       "ok": true,
       "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:41+00:00",
+      "ok": true,
+      "http": 200
      }
     ]
    },
@@ -554,7 +589,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:06+00:00",
+    "verificado_em": "2026-11-29T18:34:39+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -591,6 +626,11 @@
       "em": "2026-11-28T18:00:06+00:00",
       "ok": true,
       "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:39+00:00",
+      "ok": true,
+      "http": 200
      }
     ]
    },
@@ -620,7 +660,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:05+00:00",
+    "verificado_em": "2026-11-29T18:34:40+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -657,6 +697,11 @@
       "em": "2026-11-28T18:00:05+00:00",
       "ok": true,
       "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:40+00:00",
+      "ok": true,
+      "http": 200
      }
     ]
    },
@@ -687,7 +732,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:06+00:00",
+    "verificado_em": "2026-11-29T18:34:39+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -724,6 +769,11 @@
       "em": "2026-11-28T18:00:06+00:00",
       "ok": true,
       "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:39+00:00",
+      "ok": true,
+      "http": 200
      }
     ]
    },
@@ -756,7 +806,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:06+00:00",
+    "verificado_em": "2026-11-29T18:34:40+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -793,6 +843,11 @@
       "em": "2026-11-28T18:00:06+00:00",
       "ok": true,
       "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:40+00:00",
+      "ok": true,
+      "http": 200
      }
     ]
    },
@@ -822,7 +877,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:06+00:00",
+    "verificado_em": "2026-11-29T18:34:39+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -857,6 +912,11 @@
      },
      {
       "em": "2026-11-28T18:00:06+00:00",
+      "ok": true,
+      "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:39+00:00",
       "ok": true,
       "http": 200
      }
@@ -897,7 +957,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:07+00:00",
+    "verificado_em": "2026-11-29T18:34:41+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -939,6 +999,11 @@
       "em": "2026-11-28T18:00:07+00:00",
       "ok": true,
       "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:41+00:00",
+      "ok": true,
+      "http": 200
      }
     ]
    },
@@ -977,7 +1042,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:08+00:00",
+    "verificado_em": "2026-11-29T18:34:41+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -1019,6 +1084,11 @@
       "em": "2026-11-28T18:00:08+00:00",
       "ok": true,
       "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:41+00:00",
+      "ok": true,
+      "http": 200
      }
     ]
    },
@@ -1049,7 +1119,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:06+00:00",
+    "verificado_em": "2026-11-29T18:34:42+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -1089,6 +1159,11 @@
      },
      {
       "em": "2026-11-28T18:00:06+00:00",
+      "ok": true,
+      "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:42+00:00",
       "ok": true,
       "http": 200
      }
@@ -1129,7 +1204,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:06+00:00",
+    "verificado_em": "2026-11-29T18:34:41+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -1171,6 +1246,11 @@
       "em": "2026-11-28T18:00:06+00:00",
       "ok": true,
       "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:41+00:00",
+      "ok": true,
+      "http": 200
      }
     ]
    },
@@ -1200,7 +1280,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:06+00:00",
+    "verificado_em": "2026-11-29T18:34:40+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -1237,6 +1317,11 @@
       "em": "2026-11-28T18:00:06+00:00",
       "ok": true,
       "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:40+00:00",
+      "ok": true,
+      "http": 200
      }
     ]
    },
@@ -1267,7 +1352,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:08+00:00",
+    "verificado_em": "2026-11-29T18:34:42+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -1304,6 +1389,11 @@
       "em": "2026-11-28T18:00:08+00:00",
       "ok": true,
       "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:42+00:00",
+      "ok": true,
+      "http": 200
      }
     ]
    },
@@ -1333,7 +1423,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:06+00:00",
+    "verificado_em": "2026-11-29T18:34:40+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -1370,6 +1460,11 @@
       "em": "2026-11-28T18:00:06+00:00",
       "ok": true,
       "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:40+00:00",
+      "ok": true,
+      "http": 200
      }
     ]
    },
@@ -1400,7 +1495,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:06+00:00",
+    "verificado_em": "2026-11-29T18:34:41+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -1437,6 +1532,11 @@
       "em": "2026-11-28T18:00:06+00:00",
       "ok": true,
       "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:41+00:00",
+      "ok": true,
+      "http": 200
      }
     ]
    },
@@ -1457,7 +1557,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:09+00:00",
+    "verificado_em": "2026-11-29T18:34:43+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -1494,6 +1594,11 @@
       "em": "2026-11-28T18:00:09+00:00",
       "ok": true,
       "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:43+00:00",
+      "ok": true,
+      "http": 200
      }
     ]
    },
@@ -1514,7 +1619,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:08+00:00",
+    "verificado_em": "2026-11-29T18:34:42+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -1556,6 +1661,11 @@
       "em": "2026-11-28T18:00:08+00:00",
       "ok": true,
       "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:42+00:00",
+      "ok": true,
+      "http": 200
      }
     ]
    },
@@ -1585,7 +1695,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:08+00:00",
+    "verificado_em": "2026-11-29T18:34:42+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -1627,6 +1737,11 @@
       "em": "2026-11-28T18:00:08+00:00",
       "ok": true,
       "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:42+00:00",
+      "ok": true,
+      "http": 200
      }
     ]
    },
@@ -1657,7 +1772,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:07+00:00",
+    "verificado_em": "2026-11-29T18:34:41+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -1694,6 +1809,11 @@
       "em": "2026-11-28T18:00:07+00:00",
       "ok": true,
       "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:41+00:00",
+      "ok": true,
+      "http": 200
      }
     ]
    },
@@ -1723,7 +1843,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:07+00:00",
+    "verificado_em": "2026-11-29T18:34:42+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -1765,6 +1885,11 @@
       "em": "2026-11-28T18:00:07+00:00",
       "ok": true,
       "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:42+00:00",
+      "ok": true,
+      "http": 200
      }
     ]
    },
@@ -1797,7 +1922,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:08+00:00",
+    "verificado_em": "2026-11-29T18:34:41+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -1837,6 +1962,11 @@
      },
      {
       "em": "2026-11-28T18:00:08+00:00",
+      "ok": true,
+      "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:41+00:00",
       "ok": true,
       "http": 200
      }
@@ -1877,7 +2007,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:08+00:00",
+    "verificado_em": "2026-11-29T18:34:42+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -1919,6 +2049,11 @@
       "em": "2026-11-28T18:00:08+00:00",
       "ok": true,
       "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:42+00:00",
+      "ok": true,
+      "http": 200
      }
     ]
    },
@@ -1948,7 +2083,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:08+00:00",
+    "verificado_em": "2026-11-29T18:34:42+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -1990,6 +2125,11 @@
       "em": "2026-11-28T18:00:08+00:00",
       "ok": true,
       "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:42+00:00",
+      "ok": true,
+      "http": 200
      }
     ]
    },
@@ -2021,7 +2161,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:08+00:00",
+    "verificado_em": "2026-11-29T18:34:42+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -2058,6 +2198,11 @@
       "em": "2026-11-28T18:00:08+00:00",
       "ok": true,
       "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:42+00:00",
+      "ok": true,
+      "http": 200
      }
     ]
    },
@@ -2088,7 +2233,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:09+00:00",
+    "verificado_em": "2026-11-29T18:34:44+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -2130,6 +2275,11 @@
       "em": "2026-11-28T18:00:09+00:00",
       "ok": true,
       "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:44+00:00",
+      "ok": true,
+      "http": 200
      }
     ]
    },
@@ -2159,7 +2309,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:08+00:00",
+    "verificado_em": "2026-11-29T18:34:43+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -2201,6 +2351,11 @@
       "em": "2026-11-28T18:00:08+00:00",
       "ok": true,
       "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:43+00:00",
+      "ok": true,
+      "http": 200
      }
     ]
    },
@@ -2232,7 +2387,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:08+00:00",
+    "verificado_em": "2026-11-29T18:34:44+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -2274,6 +2429,11 @@
       "em": "2026-11-28T18:00:08+00:00",
       "ok": true,
       "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:44+00:00",
+      "ok": true,
+      "http": 200
      }
     ]
    },
@@ -2303,7 +2463,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:08+00:00",
+    "verificado_em": "2026-11-29T18:34:44+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -2345,6 +2505,11 @@
       "em": "2026-11-28T18:00:08+00:00",
       "ok": true,
       "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:44+00:00",
+      "ok": true,
+      "http": 200
      }
     ]
    },
@@ -2374,7 +2539,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:08+00:00",
+    "verificado_em": "2026-11-29T18:34:43+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -2416,6 +2581,11 @@
       "em": "2026-11-28T18:00:08+00:00",
       "ok": true,
       "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:43+00:00",
+      "ok": true,
+      "http": 200
      }
     ]
    },
@@ -2445,7 +2615,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:08+00:00",
+    "verificado_em": "2026-11-29T18:34:42+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -2480,6 +2650,11 @@
      },
      {
       "em": "2026-11-28T18:00:08+00:00",
+      "ok": true,
+      "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:42+00:00",
       "ok": true,
       "http": 200
      }
@@ -2519,7 +2694,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:08+00:00",
+    "verificado_em": "2026-11-29T18:34:43+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -2561,6 +2736,11 @@
       "em": "2026-11-28T18:00:08+00:00",
       "ok": true,
       "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:43+00:00",
+      "ok": true,
+      "http": 200
      }
     ]
    },
@@ -2592,7 +2772,7 @@
     "estado": "ativo",
     "http": 200,
     "erro": null,
-    "verificado_em": "2026-11-28T18:00:10+00:00",
+    "verificado_em": "2026-11-29T18:34:44+00:00",
     "falhas_seguidas": 0,
     "historico": [
      {
@@ -2629,6 +2809,11 @@
       "em": "2026-11-28T18:00:10+00:00",
       "ok": true,
       "http": 200
+     },
+     {
+      "em": "2026-11-29T18:34:44+00:00",
+      "ok": true,
+      "http": 200
      }
     ]
    },
@@ -2646,5 +2831,5 @@
   }
  ],
  "operador": "Taís Ramos (conta pessoal, uso didático)",
- "links_verificados_em": "2026-11-28T18:00:10+00:00"
+ "links_verificados_em": "2026-11-29T18:34:44+00:00"
 }
